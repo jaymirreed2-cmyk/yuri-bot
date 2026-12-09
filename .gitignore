@@ -1,0 +1,8 @@
+# Saphhime — never commit secrets, the venv, or the 200MB GIF library (goes to U3)
+.env
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*
+!data/.gitkeep
